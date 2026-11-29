@@ -1,4 +1,3 @@
-//Practicing Multiple Student Records using Fstream operations
 #include<iostream>
 #include<string>
 #include<fstream>
